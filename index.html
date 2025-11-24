@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GeoNews</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">🌍 GeoNews</div>
+  <button id="refresh" class="btn">Обновить местоположение</button>
+</header>
+
+<main class="main">
+  <h2 id="location-title">Определяем ваше местоположение...</h2>
+
+  <div id="map"></div>
+
+
+  <p id="coordinates" style="margin-bottom:20px;"></p>
+
+ 
+  <div id="news-container" class="news-container"></div>
+</main>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="geolocation.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

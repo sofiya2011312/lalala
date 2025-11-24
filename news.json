@@ -1,0 +1,32 @@
+{
+  "KZ": [
+    {
+      "title": "Новый IT-хаб в Астане",
+      "description": "Открылся инновационный центр для стартапов.",
+      "image": "https://triplook.me/media/resorts/photo/d/b/gk1.jpg",
+      "link": "#"
+    },
+    {
+      "title": "Развитие 5G в Казахстане",
+      "description": "Оператор связи запустил пилотный проект 5G в Алматы.",
+      "image": "https://orda.kz/uploads/sites/2/2023/01/5g-1440x810.jpg",
+      "link": "#"
+    }
+  ],
+  "RU": [
+    {
+      "title": "Новые инвестиции в образование",
+      "description": "Создаются технологические классы в школах.",
+      "image": "https://www.gov.kz/uploads/2022/9/1/970c4613ed8de9b0f7dcfd431cda0f3a_original.122725.jpg",
+      "link": "#"
+    }
+  ],
+  "DEFAULT": [
+    {
+      "title": "Новости технологий со всего мира",
+      "description": "Подборка самых интересных IT-событий недели.",
+      "image": "https://wp-s.ru/wallpapers/3/0/309416812947295/udivitelnyj-snimok-ночной-planеты.jpg",
+      "link": "#"
+    }
+  ]
+}
